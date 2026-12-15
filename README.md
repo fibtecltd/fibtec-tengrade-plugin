@@ -4,6 +4,8 @@ A Claude Code Plugin that connects Claude to TenGrade's examiner tools: list and
 
 This repository is the whole distributable unit: a plugin manifest, an MCP server reference pointing at your org's own `TenGradeMcpApi` deployment, and a Skill that teaches Claude how to use the tools safely (in particular, the two tools that spend organisation credit).
 
+Documentation: <https://docs.tengrade.co.uk/developers/mcp-server-and-plugin/> · Privacy: <https://www.tengrade.co.uk/privacy.html> · Terms: <https://www.tengrade.co.uk/terms.html> · Support: [GitHub issues](https://github.com/fibtecltd/fibtec-tengrade-plugin/issues)
+
 ## What's in here
 
 | Path | Contents |

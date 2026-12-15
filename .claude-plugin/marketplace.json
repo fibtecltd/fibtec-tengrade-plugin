@@ -3,7 +3,7 @@
   "description": "TenGrade's own Claude Code plugin: exam-building, publishing, and candidate-instance tools for an examiner organisation.",
   "owner": {
     "name": "Fibtec Limited",
-    "url": "https://github.com/fibtecltd"
+    "url": "https://www.tengrade.co.uk"
   },
   "plugins": [
     {
